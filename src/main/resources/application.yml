@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: config-server
+  security:
+    user:
+      name: config
+      password: config
+      roles:
+        - 'CONFIG'
+server:
+  port: 8888
+
+
